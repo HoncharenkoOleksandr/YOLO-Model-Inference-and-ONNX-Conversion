@@ -1,0 +1,23 @@
+You will receive two files:
+- http://yolo11n.pt – a YOLO model in PyTorch format.
+- image.png – a sample image to test against.
+
+
+
+Your assignment has two main tasks:
+
+
+
+1. Predict (image.png) using the given YOLO model.
+2. Convert the http://yolo11n.pt model to ONNX and then use the converted ONNX model to run inference on the same image.png.
+
+
+
+Detailed Instructions - Environment Setup from Scratch:
+-Create a new development environment (e.g., a fresh Python virtual environment or Docker container).
+-Install all libraries required to run the PyTorch model and to perform the ONNX conversion (e.g., torch, onnx, onnxruntime, etc.).
+
+
+Inference with the PyTorch Model
+- Load the http://yolo11n.pt model in PyTorch
+-Run inference on image.png and output the results, such as bounding box coordinates, labels, and/or a labeled output image showing detections
